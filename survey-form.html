@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Website</title>
+<link rel="stylesheet" href="survey-form.css" >
+</head>
+<body>
+<h1>Julieta's Survey Form</h1>
+<form id="form">
+<div class="form-control">
+<label for="name" id="name-label">Name</label>
+<input type="text" id="name" placeholder="Enter your name" required />
+</div>
+<div class="form-control">
+<label for="email" id="email-label">Email</label>
+<input type="email" id="email" placeholder="Enter your Email" required />
+</div>
+<div class="form-control">
+<label for="age" id="age-label">Age</label>
+<input type="text" id="age" placeholder="Age (Optional)" />
+</div>
+<div class="form-control">
+<label for="role" id="role-label">Which option best describes you</label>
+<select for="role" id="role">
+<option value="student">Student</option>
+<option value="professional">Professional</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div class="form-control">
+<label>Do you like dancing</label>
+<label for="answer-1">
+<input type="radio" id="answer-1" name="answer">Yes
+</label>
+<label for="answer-2">
+<input type="radio" id="answer-2" name="answer">No
+</label>
+<label for="answer-3">
+<input type="radio" id="answer-3" name="answer-3">Maybe
+</label>
+</div>
+<div class="form-control">
+
+<label>Dance styles you know<small>(check all that apply)</small>
+</label>
+<label for="inp-1">
+<input type="checkbox" name="inp">Hip hop 
+</label>
+
+<label for="inp-2">
+<input type="checkbox" name="inp">K-pop
+</label>
+
+<label for="inp-3">
+<input type="checkbox" name="inp">Gqom
+</label>
+
+<label for="inp-4">
+<input type="checkbox" name="inp">Kizomba
+</label>
+
+<label for="inp-5">
+<input type="checkbox" name="inp">Pantsula
+</label>
+
+<label for="inp-5">
+<input type="checkbox" name="inp">Floorwork
+</label>
+<label for="inp-6">
+<input type="checkbox" name="inp">Amapiano
+</label>
+</div>
+<div class="form-control">
+<label for="comment">Comment</label>
+<textarea name="comment" id="comment" placeholder="I like/dislike dancing because..."></textarea>
+</div>
+<button type="submit" value="submit">Submit</button>
+</form>
+
